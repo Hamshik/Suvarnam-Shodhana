@@ -1,7 +1,7 @@
 ﻿# Tarkiq-lang-Extension
 It is a Extension for Tarkiq-lang programming language
 
-Syntax highlighting (TextMate grammar) + language configuration for the Tarkic language (`.tq`).
+Syntax highlighting (TextMate grammar) + language configuration for the tarkiq-lang language (`.tq`).
 
 ## Features
 
@@ -18,7 +18,7 @@ None.
 ## Usage
 
 - Install the extension (VSIX or Marketplace).
-- Open any `.tq` file (language id: `tarkic`).
+- Open any `.tq` file (language id: `tarkiq-lang`).
 
 ## Known Issues
 

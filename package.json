@@ -1,33 +1,33 @@
 {
-  "name": "tarkic-extension",
+  "name": "tarkiq-lang-extension",
   "publisher": "hamshik",
-  "displayName": "Tarkic Extension",
-  "description": "Syntax highlighter for Tarkic-lang",
+  "displayName": "Tarkiq-lang Extension",
+  "description": "Syntax highlighter for Tarkiq-lang",
   "version": "0.0.1",
   "license": "MIT",
   "engines": {
-    "vscode": "^1.110.0"
+    "vscode": "^1.80.0"
   },
   "categories": [
     "Programming Languages"
   ],
   "contributes": {
     "languages": [{
-      "id": "tarkic",
-      "aliases": ["Tarkic", "tarkic"],
+      "id": "tarkiq-lang",
+      "aliases": ["Tarkiq", "tarkiq", "TQ", "tq"],
       "extensions": [".tq"],
       "configuration": "./language-configuration.json"
     }],
     "grammars": [{
-      "language": "tarkic",
-      "scopeName": "source.tarkic",
-      "path": "./syntaxes/tarkic.tmLanguage.json"
+      "language": "tarkiq-lang",
+      "scopeName": "source.tarkiq-lang",
+      "path": "./syntaxes/tarkiq-lang.tmLanguage.json"
     }]
   },
 
   "repository": {
     "type": "git",
-    "url": "https://github.com/hamshik/tarkiq"
+    "url": "https://github.com/hamshik/tarkiq-lang-extension.git"
   }
 
 }
