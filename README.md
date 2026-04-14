@@ -1,5 +1,6 @@
-﻿# Tarkiq-lang-Extension
-It is a Extension for Tarkiq-lang programming language
+﻿# TACA-Extension
+It is a Extension for TACA-lang(Tarkiq)
+programming language
 
 Syntax highlighting (TextMate grammar) + language configuration for the tarkiq-lang language (`.tq`).
 
