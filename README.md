@@ -1,5 +1,5 @@
-﻿# TACA-Extension
-It is a Extension for TACA-lang(Tarkiq)
+﻿# Suvarnam Shodhana
+It is a Extension for Suvarnam
 programming language
 
 Syntax highlighting (TextMate grammar) + language configuration for the tarkiq-lang language (`.tq`).
