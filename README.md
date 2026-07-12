@@ -1,14 +1,15 @@
 ﻿# Suvarnam Shodhana
-It is a Extension for Suvarnam
-programming language
 
-Syntax highlighting (TextMate grammar) + language configuration for the tarkiq-lang language (`.tq`).
+This extension provides syntax highlighting for the Suvarnam programming language.
+
+The grammar was updated to reflect tokens and keywords used by the upstream lexer and parser, including imports, loops, control flow, booleans, and operator forms such as `..` and `^^`.
 
 ## Features
 
-- Keywords (`if`, `else`, `for`, `fn`, `ret`, `return`, etc.)
-- Types (`i32`, `u64`, `f64`, `bool`, `str`, `void`, etc.)
-- Numbers, strings, operators
+- Keywords from the upstream parser such as `import`, `if`, `else`, `while`, `for`, `in`, `break`, `continue`, `fn`, `return`, `ret`, `mut`, and `var`
+- Types such as `i32`, `u64`, `f64`, `bool`, `str`, `void`, and the wider numeric family from the lexer
+- Boolean literals `true` and `false`
+- Numbers, strings, operators, and punctuation
 - Line comments `'' ...` and block comments `''' ... '''`
 - Bracket/quote auto-closing + surrounding pairs
 
@@ -19,7 +20,7 @@ None.
 ## Usage
 
 - Install the extension (VSIX or Marketplace).
-- Open any `.tq` file (language id: `tarkiq-lang`).
+- Open any `.sv` file with the language selected as Suvarnam.
 
 ## Known Issues
 

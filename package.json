@@ -1,8 +1,8 @@
 {
-  "name": "tarkiq-lang-extension",
+  "name": "suvarnam-lang-extension",
   "publisher": "hamshik",
-  "displayName": "Tarkiq-lang Extension",
-  "description": "Syntax highlighter for Tarkiq-lang",
+  "displayName": "Suvarnam Language Extension",
+  "description": "Syntax highlighting for the Suvarnam language, aligned with the upstream lexer and parser definitions",
   "version": "0.0.1",
   "license": "MIT",
   "engines": {
@@ -13,21 +13,21 @@
   ],
   "contributes": {
     "languages": [{
-      "id": "tarkiq-lang",
-      "aliases": ["Tarkiq", "tarkiq", "TQ", "tq"],
-      "extensions": [".tq"],
+      "id": "suvarnam",
+      "aliases": ["Suvarnam", "suvarnam", "SV", "sv"],
+      "extensions": [".sv", ".tq"],
       "configuration": "./language-configuration.json"
     }],
     "grammars": [{
-      "language": "tarkiq-lang",
-      "scopeName": "source.tarkiq-lang",
-      "path": "./syntaxes/tarkiq-lang.tmLanguage.json"
+      "language": "suvarnam",
+      "scopeName": "source.suvarnam",
+      "path": "./syntaxes/suvarnam.tmLanguage.json"
     }]
   },
 
   "repository": {
     "type": "git",
-    "url": "https://github.com/hamshik/tarkiq-lang-extension.git"
+    "url": "https://github.com/hamshik/suvarnam-extension.git"
   }
 
 }
