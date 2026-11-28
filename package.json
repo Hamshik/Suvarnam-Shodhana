@@ -15,7 +15,7 @@
     "languages": [{
       "id": "suvarnam",
       "aliases": ["Suvarnam", "suvarnam", "SV", "sv"],
-      "extensions": [".sv", ".tq"],
+      "extensions": [".sv"],
       "configuration": "./language-configuration.json"
     }],
     "grammars": [{
