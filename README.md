@@ -1,6 +1,6 @@
 ﻿# Suvarnam Shodhana
 
-This extension provides syntax highlighting for the Suvarnam programming language.
+This extension provides syntax highlighting and basic IntelliSense for the Suvarnam programming language.
 
 The grammar was updated to reflect tokens and keywords used by the upstream lexer and parser, including imports, loops, control flow, booleans, and operator forms such as `..` and `^^`.
 
@@ -12,10 +12,11 @@ The grammar was updated to reflect tokens and keywords used by the upstream lexe
 - Numbers, strings, operators, and punctuation
 - Line comments `'' ...` and block comments `''' ... '''`
 - Bracket/quote auto-closing + surrounding pairs
+- Language server completions for keywords, types, and common code snippets
 
 ## Requirements
 
-None.
+Node.js and npm are required to build the extension. The build script installs the extension's npm dependencies on its first run.
 
 ## Usage
 
@@ -24,10 +25,21 @@ None.
 
 ## Known Issues
 
-- This extension provides syntax highlighting only (no IntelliSense/LSP yet).
+- Completion currently offers language keywords, types, and snippets. It does not yet query the Suvarnam compiler, so compiler-backed diagnostics, symbol completion, and go to definition are not available yet.
+
+## Building
+
+Install `@vscode/vsce` once, then run:
+
+```bash
+npm install --global @vscode/vsce
+./build.sh
+```
+
+The script packages the extension as `suvarnam.vsix` and installs it in VS Code. To install an existing package directly, run `./build.sh path/to/extension.vsix` or `code --install-extension path/to/extension.vsix`.
 
 ## Release Notes
 
 ### 0.0.1
 
-Initial release.
+Initial release with syntax highlighting and basic language-server completions.

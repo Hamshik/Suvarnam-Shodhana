@@ -2,16 +2,45 @@
   "name": "suvarnam-lang-extension",
   "publisher": "hamshik",
   "displayName": "Suvarnam Language Extension",
-  "description": "Syntax highlighting for the Suvarnam language, aligned with the upstream lexer and parser definitions",
-  "version": "0.0.1",
+  "description": "Language support and IntelliSense for the Suvarnam language",
+  "version": "0.0.2",
   "license": "MIT",
   "engines": {
     "vscode": "^1.80.0"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [
+    
+  ],
+  "scripts": {
+    "compile": "tsc -p .",
+    "vscode:prepublish": "npm run compile"
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.1",
+    "vscode-languageserver": "^9.0.1",
+    "vscode-languageserver-textdocument": "^1.0.11"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.5.3"
   },
   "categories": [
     "Programming Languages"
   ],
   "contributes": {
+    "configurationDefaults": {
+      "[suvarnam]": {
+        "editor.quickSuggestions": {
+          "other": true,
+          "comments": false,
+          "strings": false
+        },
+        "editor.suggestOnTriggerCharacters": true,
+        "editor.snippetSuggestions": "top"
+      }
+    },
     "languages": [{
       "id": "suvarnam",
       "aliases": ["Suvarnam", "suvarnam", "SV", "sv"],
@@ -29,5 +58,4 @@
     "type": "git",
     "url": "https://github.com/hamshik/suvarnam-extension.git"
   }
-
 }

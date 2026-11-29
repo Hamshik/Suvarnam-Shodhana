@@ -19,6 +19,10 @@ else
         exit 1
     fi
 
+    if [[ ! -d node_modules ]]; then
+        npm install
+    fi
+
     vsix="suvarnam.vsix"
     vsce package --out "$vsix"
 fi
