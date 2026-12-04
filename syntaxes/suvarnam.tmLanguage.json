@@ -40,7 +40,7 @@
       "patterns": [
         {
           "name": "keyword.control.suvarnam",
-          "match": "\\b(import|else|if|for|while|var|mut|class|pub|public|private|protected|static|in|break|continue|fn|ret|return)\\b"
+          "match": "\\b(import|else|if|for|while|var|mut|class|pub|public|private|protected|static|in|break|continue|fn|ret|return|self)\\b"
         }
       ]
     },

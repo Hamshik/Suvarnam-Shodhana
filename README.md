@@ -39,6 +39,6 @@ The script downloads a Node 20-compatible version of `@vscode/vsce` with `npx`, 
 
 ## Release Notes
 
-### 0.0.1
+### 0.0.2
 
 Initial release with syntax highlighting and basic language-server completions.
