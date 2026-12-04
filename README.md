@@ -29,14 +29,13 @@ Node.js and npm are required to build the extension. The build script installs t
 
 ## Building
 
-Install `@vscode/vsce` once, then run:
+Run the build script:
 
 ```bash
-npm install --global @vscode/vsce
 ./build.sh
 ```
 
-The script packages the extension as `suvarnam.vsix` and installs it in VS Code. To install an existing package directly, run `./build.sh path/to/extension.vsix` or `code --install-extension path/to/extension.vsix`.
+The script downloads a Node 20-compatible version of `@vscode/vsce` with `npx`, packages the extension as `suvarnam.vsix`, and installs it in VS Code. It does not require a global npm install. To install an existing package directly, run `./build.sh path/to/extension.vsix` or `code --install-extension path/to/extension.vsix`.
 
 ## Release Notes
 

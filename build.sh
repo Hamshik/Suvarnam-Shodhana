@@ -14,17 +14,12 @@ else
         printf 'npm is required to package this extension. Install Node.js (which includes npm), or install an existing VSIX with:\n  code --install-extension path/to/extension.vsix\n' >&2
         exit 1
     fi
-    if ! command -v vsce >/dev/null 2>&1; then
-        printf 'vsce is required to package this extension. Install it with:\n  npm install --global @vscode/vsce\n' >&2
-        exit 1
-    fi
-
     if [[ ! -d node_modules ]]; then
         npm install
     fi
 
     vsix="suvarnam.vsix"
-    vsce package --out "$vsix"
+    npx --yes --package @vscode/vsce@3.6.0 vsce package --out "$vsix"
 fi
 
 if ! command -v code >/dev/null 2>&1; then
