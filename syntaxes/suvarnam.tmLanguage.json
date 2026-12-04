@@ -4,6 +4,7 @@
   "scopeName": "source.suvarnam",
   "patterns": [
     { "include": "#comments" },
+    { "include": "#directives" },
     { "include": "#keywords" },
     { "include": "#types" },
     { "include": "#constants" },
@@ -14,6 +15,14 @@
     { "include": "#variables" }
   ],
   "repository": {
+    "directives": {
+      "patterns": [
+        {
+          "name": "keyword.control.directive.suvarnam",
+          "match": "#[a-zA-Z_][a-zA-Z0-9_]*"
+        }
+      ]
+    },
     "comments": {
       "patterns": [
         {
@@ -31,7 +40,7 @@
       "patterns": [
         {
           "name": "keyword.control.suvarnam",
-          "match": "\\b(import|if|else|while|for|in|break|continue|fn|return|ret|var|mut)\\b"
+          "match": "\\b(import|else|if|for|while|var|mut|class|pub|public|private|protected|static|in|break|continue|fn|ret|return)\\b"
         }
       ]
     },
@@ -39,7 +48,7 @@
       "patterns": [
         {
           "name": "storage.type.suvarnam",
-          "match": "\\b(i8|i16|i32|i64|i128|u8|u16|u32|u64|u128|f32|f64|f128|uf32|uf64|uf128|str|char|bool|void|any|struct)\\b"
+          "match": "\\b(i8|i16|i32|i64|i128|u8|u16|u32|u64|u128|f32|f64|f128|uf32|uf64|uf128|str|char|bool|void|any)\\b"
         }
       ]
     },
@@ -59,7 +68,7 @@
       "patterns": [
         {
           "name": "entity.name.function.suvarnam",
-          "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*(?=\\s*\\()"
+          "match": "\\b[@a-zA-Z_][a-zA-Z0-9_]*(?=\\s*\\()"
         }
       ]
     },
@@ -67,7 +76,7 @@
       "patterns": [
         {
           "name": "variable.other.suvarnam",
-          "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b"
+          "match": "\\b[@a-zA-Z_][a-zA-Z0-9_]*\\b"
         }
       ]
     },
@@ -109,7 +118,7 @@
       "patterns": [
         {
           "name": "keyword.operator.suvarnam",
-          "match": "(\\+\\+|--|\\.\\.|\\^\\^=?|<<=?|>>=?|==|!=|<=|>=|\\+=|-=|\\*=|/=|%=|&&|\\|\\||=|[+\\-*/%<>!~&|^:;,.])"
+          "match": "(--->|-->|->|::|\\.\\.\\.|\\.\\.|\\+\\+|--|\\^\\^=?|<<=?|>>=?|==|!=|<=|>=|\\+=|-=|\\*=|/=|%=|&&|\\|\\||[+\\-*/%<>!~&|^=:;,.])"
         }
       ]
     }

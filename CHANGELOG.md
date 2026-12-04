@@ -6,4 +6,9 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
-- Initial release
+- Updated syntax highlighting and completions against the Suvarnam parser and lexer.
+
+## [0.0.2]
+
+- Added class declarations and access/static modifiers.
+- Added Suvarnam ranges, dereference arrows, directives, character literals, and assignment/power operators.

@@ -15,8 +15,9 @@ const connection = createConnection(ProposedFeatures.all);
 const documents: TextDocuments<TextDocument> = new TextDocuments(TextDocument);
 
 const keywords: CompletionItem[] = [
-  'import', 'var', 'mut', 'fn', 'struct', 'if', 'else', 'for', 'in',
-  'while', 'return', 'ret', 'break', 'continue', 'true', 'false',
+  'import', 'else', 'if', 'for', 'var', 'class', 'pub', 'public',
+  'private', 'protected', 'static', 'while', 'in', 'break', 'continue',
+  'mut', 'fn', 'ret', 'return', 'true', 'false',
 ].map((label) => ({ label, kind: CompletionItemKind.Keyword }));
 
 const types: CompletionItem[] = [
@@ -26,6 +27,13 @@ const types: CompletionItem[] = [
 ].map((label) => ({ label, kind: CompletionItemKind.TypeParameter }));
 
 const snippets: CompletionItem[] = [
+  {
+    label: 'class',
+    detail: 'Class declaration',
+    kind: CompletionItemKind.Snippet,
+    insertText: 'class ${1:Name} {\n\t${2}\n}',
+    insertTextFormat: InsertTextFormat.Snippet,
+  },
   {
     label: 'fn',
     detail: 'Function declaration',

@@ -6,10 +6,10 @@ The grammar was updated to reflect tokens and keywords used by the upstream lexe
 
 ## Features
 
-- Keywords from the upstream parser such as `import`, `if`, `else`, `while`, `for`, `in`, `break`, `continue`, `fn`, `return`, `ret`, `mut`, and `var`
+- Keywords from the upstream lexer and parser such as `import`, `if`, `else`, `while`, `for`, `in`, `break`, `continue`, `fn`, `return`, `ret`, `mut`, `var`, `class`, `pub`, `public`, `private`, `protected`, and `static`
 - Types such as `i32`, `u64`, `f64`, `bool`, `str`, `void`, and the wider numeric family from the lexer
 - Boolean literals `true` and `false`
-- Numbers, strings, operators, and punctuation
+- Numbers, strings, character literals, ranges, directives, and Suvarnam operators including `^^`, `..`, `::`, `->`, `-->`, and `--->
 - Line comments `'' ...` and block comments `''' ... '''`
 - Bracket/quote auto-closing + surrounding pairs
 - Language server completions for keywords, types, and common code snippets
