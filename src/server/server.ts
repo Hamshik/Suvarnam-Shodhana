@@ -17,7 +17,7 @@ const documents: TextDocuments<TextDocument> = new TextDocuments(TextDocument);
 const keywords: CompletionItem[] = [
   'import', 'else', 'if', 'for', 'var', 'class', 'pub', 'public',
   'private', 'protected', 'static', 'while', 'in', 'break', 'continue',
-  'mut', 'fn', 'ret', 'return', 'true', 'false',
+  'mut', 'fn', 'ret', 'return', 'true', 'false', 'null', 'nil'
 ].map((label) => ({ label, kind: CompletionItemKind.Keyword }));
 
 const types: CompletionItem[] = [
