@@ -28,6 +28,13 @@ const types: CompletionItem[] = [
 
 const snippets: CompletionItem[] = [
   {
+    label: 'import',
+    detail: 'Import module',
+    kind: CompletionItemKind.Snippet,
+    insertText: 'import "${1:path}";',
+    insertTextFormat: InsertTextFormat.Snippet,
+  },
+  {
     label: 'class',
     detail: 'Class declaration',
     kind: CompletionItemKind.Snippet,
@@ -62,12 +69,19 @@ const snippets: CompletionItem[] = [
     insertText: 'for ${1:item} in ${2:items} {\n\t$0\n}',
     insertTextFormat: InsertTextFormat.Snippet,
   },
+  {
+    label: 'while',
+    detail: 'While loop',
+    kind: CompletionItemKind.Snippet,
+    insertText: 'while ${1:condition} {\n\t$0\n}',
+    insertTextFormat: InsertTextFormat.Snippet,
+  },
 ];
 
 connection.onInitialize((_params: InitializeParams): InitializeResult => ({
   capabilities: {
     textDocumentSync: TextDocumentSyncKind.Incremental,
-    completionProvider: { triggerCharacters: [':'] },
+    completionProvider: { triggerCharacters: [':', '#', '.'] },
   },
   serverInfo: { name: 'Suvarnam Language Server', version: '0.1.0' },
 }));

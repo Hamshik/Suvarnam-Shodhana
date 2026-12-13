@@ -8,6 +8,12 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 - Updated syntax highlighting and completions against the Suvarnam parser and lexer.
 
+## [0.0.3]
+
+- Removed non-lexer keywords from syntax highlighting.
+- Added import and while-loop snippets.
+- Updated completion trigger characters.
+
 ## [0.0.2]
 
 - Added class declarations and access/static modifiers.
