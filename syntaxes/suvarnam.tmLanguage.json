@@ -40,7 +40,7 @@
       "patterns": [
         {
           "name": "keyword.control.suvarnam",
-          "match": "\\b(import|else|if|for|while|var|mut|class|pub|public|private|null|nil|protected|static|in|break|continue|fn|ret|return|self|new)\\b"
+          "match": "\\b(import|else|if|for|while|var|mut|class|pub|public|private|null|nil|protected|static|in|break|continue|fn|ret|return|self|new|del)\\b"
         }
       ]
     },
@@ -118,7 +118,7 @@
       "patterns": [
         {
           "name": "keyword.operator.suvarnam",
-          "match": "(--->|-->|->|::|\\.\\.\\.|\\.\\.|\\+\\+|--|\\^\\^=?|<<=?|>>=?|==|!=|<=|>=|\\+=|-=|\\*=|/=|%=|&&|\\|\\||[+\\-*/%<>!~&|^=:;,.])"
+          "match": "(--->|-->|->|::|\\.\\.\\.|\\.\\.|\\+\\+|--|\\^\\^=?|<<=?|>>=?|==|!=|<=|>=|\\+=|-=|\\*=|/=|%=|&&|\\|\\||[+\\-*/%<>!?~&|^=:;,.\\[\\](){}])"
         }
       ]
     }
