@@ -40,7 +40,11 @@
       "patterns": [
         {
           "name": "keyword.control.suvarnam",
-          "match": "(\\b(import|else|if|for|while|var|mut|class|pub|public|private|null|nil|protected|static|in|break|continue|fn|ret|return|new|del)\\b|\\bdel\\*\\[\\])"
+          "match": "(\\b(import|else|if|for|while|var|mut|in|break|continue|fn|ret|return|new|del)\\b|\\bdel\\*\\[\\])"
+        },
+        {
+          "name": "keyword.modifier.suvarnam",
+          "match": "\\b(class|pub|public|private|protected|static)\\b"
         }
       ]
     },
@@ -61,6 +65,10 @@
         {
           "name": "constant.language.boolean.suvarnam",
           "match": "\\b(true|false)\\b"
+        },
+        {
+          "name": "constant.language.null.suvarnam",
+          "match": "\\b(null|nil)\\b"
         },
         {
           "name": "constant.other.suvarnam",

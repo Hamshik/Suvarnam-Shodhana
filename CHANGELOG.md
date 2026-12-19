@@ -17,4 +17,4 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 ## [0.0.2]
 
 - Added class declarations and access/static modifiers.
-- Added Suvarnam ranges, dereference arrows, directives, character literals, and assignment/power operators.
+- Added Suvarnam ranges, dereference arrows, directives, character literals, and assignment/power operators
