@@ -5,3 +5,6 @@ vsc-extension-quickstart.md
 *.vsix
 src/**
 tsconfig.json
+node_modules
+.github
+.vscode

@@ -10,14 +10,13 @@
     "vscode": "^1.80.0"
   },
   "main": "./out/extension.js",
-  "activationEvents": [
-    
-  ],
+  "activationEvents": [],
   "scripts": {
     "compile": "tsc -p .",
     "vscode:prepublish": "npm run compile"
   },
   "dependencies": {
+    "@vscode/vsce": "^4.1.1",
     "vscode-languageclient": "^9.0.1",
     "vscode-languageserver": "^9.0.1",
     "vscode-languageserver-textdocument": "^1.0.11"
@@ -42,19 +41,30 @@
         "editor.snippetSuggestions": "top"
       }
     },
-    "languages": [{
-      "id": "suvarnam",
-      "aliases": ["Suvarnam", "suvarnam", "SV", "sv"],
-      "extensions": [".sv"],
-      "configuration": "./language-configuration.json"
-    }],
-    "grammars": [{
-      "language": "suvarnam",
-      "scopeName": "source.suvarnam",
-      "path": "./syntaxes/suvarnam.tmLanguage.json"
-    }]
+    "languages": [
+      {
+        "id": "suvarnam",
+        "aliases": [
+          "Suvarnam",
+          "suvarnam",
+          "SV",
+          "sv"
+        ],
+        "extensions": [
+          ".sv",
+          ".sa"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "suvarnam",
+        "scopeName": "source.suvarnam",
+        "path": "./syntaxes/suvarnam.tmLanguage.json"
+      }
+    ]
   },
-
   "repository": {
     "type": "git",
     "url": "https://github.com/hamshik/suvarnam-extension.git"

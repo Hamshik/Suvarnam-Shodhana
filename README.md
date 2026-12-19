@@ -1,4 +1,4 @@
-﻿# Suvarnam Shodhana
+﻿## Suvarnam Shodhana
 
 This extension provides syntax highlighting and basic IntelliSense for the Suvarnam programming language.
 
@@ -26,7 +26,7 @@ Node.js and npm are required to build the extension. The build script installs t
 ## Usage
 
 - Install the extension (VSIX or Marketplace).
-- Open any `.sv` file with the language selected as Suvarnam.
+- Open any `.sv` or `.sa` file with the language selected as Suvarnam.
 
 ## Known Issues
 

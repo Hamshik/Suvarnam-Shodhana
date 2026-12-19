@@ -40,12 +40,16 @@
       "patterns": [
         {
           "name": "keyword.control.suvarnam",
-          "match": "\\b(import|else|if|for|while|var|mut|class|pub|public|private|null|nil|protected|static|in|break|continue|fn|ret|return|self|new|del)\\b"
+          "match": "(\\b(import|else|if|for|while|var|mut|class|pub|public|private|null|nil|protected|static|in|break|continue|fn|ret|return|new|del)\\b|\\bdel\\*\\[\\])"
         }
       ]
     },
     "types": {
       "patterns": [
+        {
+          "name": "entity.name.type.suvarnam",
+          "match": "\\b[A-Z][a-zA-Z0-9_]*(?=\\s*\\*?\\s*\\[[^\\]\\r\\n]*\\])"
+        },
         {
           "name": "storage.type.suvarnam",
           "match": "\\b(i8|i16|i32|i64|i128|u8|u16|u32|u64|u128|f32|f64|f128|uf32|uf64|uf128|str|char|bool|void|any)\\b"
@@ -60,7 +64,7 @@
         },
         {
           "name": "constant.other.suvarnam",
-          "match": "\\b[A-Z_][A-Z0-9_]*\\b"
+          "match": "\\b([A-Z_][A-Z0-9_]*|self)\\b"
         }
       ]
     },
