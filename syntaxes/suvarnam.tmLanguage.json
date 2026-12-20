@@ -39,12 +39,44 @@
     "keywords": {
       "patterns": [
         {
-          "name": "keyword.control.suvarnam",
-          "match": "(\\b(import|else|if|for|while|var|mut|in|break|continue|fn|ret|return|new|del)\\b|\\bdel\\*\\[\\])"
+          "name": "keyword.control.conditional.suvarnam",
+          "match": "\\b(if|else)\\b"
+        },
+        {
+          "name": "keyword.control.loop.suvarnam",
+          "match": "\\b(for|while|in|break|continue)\\b"
+        },
+        {
+          "name": "keyword.control.import.suvarnam",
+          "match": "\\bimport\\b"
+        },
+        {
+          "name": "keyword.control.flow.suvarnam",
+          "match": "\\b(ret|return)\\b"
+        },
+        {
+          "name": "storage.type.function.suvarnam",
+          "match": "\\bfn\\b"
+        },
+        {
+          "name": "storage.type.class.suvarnam",
+          "match": "\\bclass\\b"
+        },
+        {
+          "name": "keyword.operator.memory.suvarnam",
+          "match": "\\b(new|del)\\b|\\bdel\\*\\[\\]"
+        },
+        {
+          "name": "storage.type.suvarnam",
+          "match": "\\bvar\\b"
+        },
+        {
+          "name": "storage.modifier.mutability.suvarnam",
+          "match": "\\bmut\\b"
         },
         {
           "name": "keyword.modifier.suvarnam",
-          "match": "\\b(class|pub|public|private|protected|static)\\b"
+          "match": "\\b(pub|public|private|protected|static)\\b"
         }
       ]
     },
