@@ -68,7 +68,7 @@
         },
         {
           "name": "storage.type.suvarnam",
-          "match": "\\bvar\\b"
+          "match": "\\blet\\b"
         },
         {
           "name": "storage.modifier.mutability.suvarnam",
