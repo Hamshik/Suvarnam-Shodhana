@@ -7,7 +7,6 @@
     "outDir": "out",
     "strict": true,
     "sourceMap": true,
-    "esModuleInterop": true,
     "skipLibCheck": true
   },
   "include": ["src/**/*.ts"]

@@ -3,7 +3,7 @@
   "publisher": "hamshik",
   "displayName": "Suvarnam Language Extension",
   "description": "Language support and IntelliSense for the Suvarnam language",
-  "icon": "icon.png",
+  "icon": "./icons/icon.png",
   "version": "0.0.3",
   "license": "MIT",
   "engines": {
@@ -54,7 +54,11 @@
           ".sv",
           ".sa"
         ],
-        "configuration": "./language-configuration.json"
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/extension.png",
+          "dark":  "./icons/extension.png"
+        }
       }
     ],
     "grammars": [

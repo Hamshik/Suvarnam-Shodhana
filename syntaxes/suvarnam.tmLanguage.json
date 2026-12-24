@@ -60,19 +60,15 @@
         },
         {
           "name": "storage.type.class.suvarnam",
-          "match": "\\bclass\\b"
+          "match": "\\bclass|enum\\b"
         },
         {
           "name": "keyword.operator.memory.suvarnam",
-          "match": "\\b(new|del)\\b|\\bdel\\*\\[\\]"
+          "match": "\\b(new|del)\\b"
         },
         {
           "name": "storage.type.suvarnam",
-          "match": "\\blet\\b"
-        },
-        {
-          "name": "storage.modifier.mutability.suvarnam",
-          "match": "\\bmut\\b"
+          "match": "\\blet|mut\\b"
         },
         {
           "name": "keyword.modifier.suvarnam",

@@ -19,7 +19,7 @@ else
     fi
 
     vsix="suvarnam.vsix"
-    npx --yes --package @vscode/vsce@3.6.0 vsce package --out "$vsix"
+    npx vsce package --out "$vsix"
 fi
 
 if ! command -v code >/dev/null 2>&1; then
