@@ -68,7 +68,7 @@
         },
         {
           "name": "storage.type.suvarnam",
-          "match": "\\blet|mut\\b"
+          "match": "\\blet|mut|var\\b"
         },
         {
           "name": "keyword.modifier.suvarnam",

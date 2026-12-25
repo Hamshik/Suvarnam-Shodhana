@@ -1,7 +1,7 @@
 {
   "name": "suvarnam-lang-extension",
   "publisher": "hamshik",
-  "displayName": "Suvarnam Language Extension",
+  "displayName": "𑎱𑎻𑎮𑎠𑏑𑏌(Suvarnam)",
   "description": "Language support and IntelliSense for the Suvarnam language",
   "icon": "./icons/icon.png",
   "version": "0.0.3",
@@ -51,7 +51,6 @@
           "sv"
         ],
         "extensions": [
-          ".sv",
           ".sa"
         ],
         "configuration": "./language-configuration.json",
